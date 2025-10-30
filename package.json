@@ -1,7 +1,7 @@
 {
-  "name": "@teampimcserver/hexo-cookieconsent",
+  "name": "hexo-plugin-cookieconsent",
   "version": "1.0.1",
-  "description": "A hexo plugin for quickly adding the https://github.com/insites/cookieconsent/ lightweight JavaScript plugin for alerting users about the use of cookies on your website.",
+  "description": "A hexo plugin for quickly adding the orestbida/cookieconsent lightweight JavaScript plugin for alerting users about the use of cookies on your website.",
   "main": "index.js",
   "scripts": {
     "test": "mocha test/*.test.js",
@@ -9,19 +9,19 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+ssh://git@github.com/yupix/hexo-cookieconsent.git"
+    "url": "git+https://github.com/neoalienson/hexo-plugin-cookieconsent.git"
   },
   "keywords": [
     "cookieconsent",
     "hexo",
     "gdpr"
   ],
-  "author": "Scott Adams",
+  "author": "neo01.com",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/yupix/hexo-cookieconsent/issues"
+    "url": "https://github.com/neoalienson/hexo-plugin-cookieconsent/issues"
   },
-  "homepage": "https://github.com/yupix/hexo-cookieconsent#readme",
+  "homepage": "https://github.com/neoalienson/hexo-plugin-cookieconsent#readme",
   "dependencies": {
     "bluebird": "^3.5.3",
     "cheerio": "^1.0.0-rc.2"

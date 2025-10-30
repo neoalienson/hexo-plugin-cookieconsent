@@ -1,11 +1,11 @@
-# hexo-cookieconsent
+# hexo-plugin-cookieconsent
 
-A hexo plugin for quickly adding the lightweight JavaScript plugin for alerting users about the use of cookies on your website.
+A hexo plugin for quickly adding the [orestbida/cookieconsent](https://github.com/orestbida/cookieconsent) lightweight JavaScript plugin for alerting users about the use of cookies on your website.
 
 ## Installation
 
 ``` bash
-$ npm i hexo-cookieconsent
+$ npm i hexo-plugin-cookieconsent
 ```
 
 ## Usage
@@ -28,6 +28,7 @@ cookieconsent:
   enable: true
   jsUrl: "/js/cookieconsent.umd.js"  # Optional: custom JS file URL
   cssUrl: "/css/cookieconsent.css"   # Optional: custom CSS file URL
+  priority: 10                        # Optional: filter execution priority (default: 10)
 ```
 
 To download the files locally from one of the cookie consent library:
@@ -45,6 +46,7 @@ You can disable JavaScript injection when the JS is concatenated with other scri
 cookieconsent:
   enable: true
   injectJs: false  # Optional: disable JS injection (default: true)
+  priority: 10     # Optional: filter execution priority (default: 10)
 ```
 
 When `injectJs` is set to `false`, you'll need to manually include the cookie consent library and call `CookieConsent.run(options)` in your own scripts.

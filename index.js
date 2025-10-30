@@ -65,5 +65,6 @@ const defaultOptions = {
 };
 
 hexo.config.cookieconsent.options = Object.assign(defaultOptions, hexo.config.cookieconsent.options || {});
+const priority = hexo.config.cookieconsent.priority !== undefined ? hexo.config.cookieconsent.priority : 10;
 
-hexo.extend.filter.register('after_generate', CookieConsent);
+hexo.extend.filter.register('after_generate', CookieConsent, priority);
